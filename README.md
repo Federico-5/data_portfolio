@@ -19,6 +19,11 @@ An econometrics research paper (ECO B2000, CCNY) using IPUMS CPS microdata to te
 
 **Tools:** R, dplyr, ggplot2, fixest (fixed-effects regression)
 
+### [Wine Retail Database — MySQL Design and SQL Analysis](wine-retail-database/)
+A relational database for a multi-state wine retailer (CIS 9340, Baruch): a 26-table schema in third normal form, ER model, data dictionary, and a synthetic dataset of about 35,000 rows, plus ten analytical queries on revenue by channel, subscription plans, inventory alerts, and customer rankings.
+
+**Tools:** MySQL, SQL (CTEs, window functions), MySQL Workbench
+
 ## Structure
 
 - **`nyc-parking-violations/`** — Python/pandas analysis
@@ -29,5 +34,10 @@ An econometrics research paper (ECO B2000, CCNY) using IPUMS CPS microdata to te
 - **`immigrant-earnings-cps/`** — R econometrics analysis
   - `report/` — full written paper (PDF)
   - `code/` — R script for regressions and figures
+- **`wine-retail-database/`** — MySQL database design and SQL analysis
+  - `model/` — MySQL Workbench model
+  - `sql/` — schema, synthetic data, and ten analytical queries with results
+  - `docs/` — data dictionary for all 26 tables
+  - `images/` — ER diagram
 
 Each project folder has its own README with methodology, findings, and a guide to its contents.
