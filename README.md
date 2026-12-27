@@ -33,6 +33,7 @@ A relational database for a multi-state wine retailer (CIS 9340, Baruch): a 26-t
 
 - **`us-air-quality/`** — Tableau dashboard
   - `tableau/` — packaged Tableau workbook with data
+  - `images/` — dashboard image
 - **`nyc-parking-violations/`** — Python/pandas analysis
   - `notebook/` — Jupyter notebook (data pull, cleaning, EDA)
   - `data/` — raw dataset (CSV)

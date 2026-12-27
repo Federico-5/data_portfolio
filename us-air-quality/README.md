@@ -4,6 +4,8 @@ An interactive Tableau dashboard on air quality across U.S. counties from 2016 t
 
 **Course:** CIS 9655 — Data Visualization, Baruch College (Fall 2026), individual project
 
+![Dashboard](images/dashboard.png)
+
 ## Questions
 
 1. Where in the United States are poor air quality days most frequent?
@@ -65,7 +67,8 @@ An interactive Tableau dashboard on air quality across U.S. counties from 2016 t
 
 | Path | Description |
 |---|---|
-| [`tableau/US_Air_Quality_Dashboard.twbx`](tableau/US_Air_Quality_Dashboard.twbx) | Packaged Tableau workbook with the data included (open in Tableau Desktop or Tableau Public) |
+| [`tableau/US_Air_Quality_Dashboard.twbx`](tableau/US_Air_Quality_Dashboard.twbx) | Packaged Tableau workbook with the data included (open in Tableau Desktop, Tableau Public, or the free Tableau Reader) |
+| [`images/dashboard.png`](images/dashboard.png) | Image of the finished dashboard |
 
 ## Tools
 
