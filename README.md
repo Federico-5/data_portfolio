@@ -4,10 +4,15 @@ Ciao, I'm Federico — a Business Analytics graduate student focused on data-dri
 
 - MS in Business Analytics (Data Analysis), Baruch College – Zicklin School of Business (expected May 2027)
 - BA Business Administration, City College of New York, Summa Cum Laude (May 2024)
-- Python, R, MySQL, Excel
+- Python, R, MySQL, Tableau, Excel
 - Fluent in English, Italian, and Spanish
 
 ## Projects
+
+### [U.S. Air Quality Dashboard](us-air-quality/)
+An interactive Tableau dashboard on EPA air quality data for U.S. counties from 2016 to 2025. It maps where poor air days are most frequent, finds counties with good typical air but extreme episodes, tracks AQI categories over ten years, and compares the main pollutants by region.
+
+**Tools:** Tableau (calculated fields, mapping, dashboard filters), EPA AirData
 
 ### [NYC Parking Violations Analysis](nyc-parking-violations/)
 Python/pandas exploratory analysis of 10,000 NYC parking and camera-issued violations pulled from the NYC Open Data API — cleaning inconsistent categorical data and identifying which violation types, boroughs, and precincts drive citywide enforcement activity.
@@ -26,6 +31,8 @@ A relational database for a multi-state wine retailer (CIS 9340, Baruch): a 26-t
 
 ## Structure
 
+- **`us-air-quality/`** — Tableau dashboard
+  - `tableau/` — packaged Tableau workbook with data
 - **`nyc-parking-violations/`** — Python/pandas analysis
   - `notebook/` — Jupyter notebook (data pull, cleaning, EDA)
   - `data/` — raw dataset (CSV)
